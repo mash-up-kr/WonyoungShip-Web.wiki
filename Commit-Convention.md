@@ -1,10 +1,13 @@
 
-**Commit Rule**
+## Commit Rule
 - 제목은 최대 50글자를 넘기지 않는다.
-- commit message는 영어로 작성한다.
+- commit message는 영어로 작성하며, 동사로 시작하도록 작성한다. (ex. add, update... etc.)
+- type, message 대소문자는 구분하지 않는다. 
 - 마침표 및 특수 기호는 사용하지 않는다. 
 
 </br>
+
+## Type Convention
 
 | Type     | Subject                                                                 |
 |----------|-------------------------------------------------------------------------|
